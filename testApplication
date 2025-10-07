@@ -1,0 +1,67 @@
+// ------------------------------
+// Unit 0 Example Code for Task Management App
+// ------------------------------
+
+// ------------------------------
+// 1. Values, Data Types, and Operations
+// ------------------------------
+
+// Pseudocode: Store the number of tasks completed and total tasks, then calculate completion percentage
+let completedTasks = 5; // number value
+let totalTasks = 8;     // number value
+
+// Using arithmetic operation to calculate percentage
+let completionRate = (completedTasks / totalTasks) * 100; // division and multiplication
+console.log("Completion Rate:", completionRate + "%"); // testing output
+
+// ------------------------------
+// 2. Stringing Characters Together
+// ------------------------------
+
+// Pseudocode: Create a message to the user that combines strings and variables
+let userName = "Alex"; // string value
+let message = "Hello, " + userName + "! You have " + (totalTasks - completedTasks) + " tasks remaining today."; // concatenating strings with variables
+console.log(message); // testing output
+
+// ------------------------------
+// 3. Control Structures and Logic
+// ------------------------------
+
+// Pseudocode: Check if the user has completed all tasks, display a special message if they have
+if (completedTasks === totalTasks) {
+    console.log("Great job! You completed all your tasks!"); // message if condition is true
+} else {
+    console.log("Keep going! You have more tasks to finish."); // message if condition is false
+}
+
+// ------------------------------
+// 4. Building Arrays
+// ------------------------------
+
+// Pseudocode: Store a list of today’s tasks in an array
+let tasks = ["Finish report", "Read emails", "Prepare presentation", "Call client"]; // building an array
+console.log("Today's tasks:", tasks); // testing output
+
+// ------------------------------
+// 5. Using Arrays
+// ------------------------------
+
+// Pseudocode: Access and log the first and last task dynamically
+console.log("First task:", tasks[0]); // accessing first item
+console.log("Last task:", tasks[tasks.length - 1]); // accessing last item dynamically using array length
+
+// ------------------------------
+// 6. Creating and Using Objects
+// ------------------------------
+
+// Pseudocode: Store a user profile with multiple related properties
+let userProfile = {
+    name: "Alex",
+    email: "alex@example.com",
+    tasksCompleted: completedTasks,
+    totalTasks: totalTasks
+};
+
+console.log("User Profile:", userProfile); // testing output
+console.log("User Name:", userProfile.name); // accessing a property dynamically
+console.log("Tasks Completed:", userProfile.tasksCompleted); // accessing another property
